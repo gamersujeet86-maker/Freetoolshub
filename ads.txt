@@ -1,0 +1,4 @@
+# FreeToolsHub ads.txt
+# This file is intentionally unconfigured until an approved advertising account is active.
+# Once your Google AdSense account is approved, replace this comment with your verified line:
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0

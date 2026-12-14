@@ -1,0 +1,6 @@
+{
+  "name": "FreeToolsHub",
+  "description": "Free online tools for everyday tasks — compress images, edit PDFs, analyze text, format code, and calculate percentages, GST, and EMI directly in your browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

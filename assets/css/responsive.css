@@ -1,0 +1,173 @@
+/* FreeToolsHub — Responsive Breakpoints (320px to 1440px+) */
+
+@media (max-width: 1120px) {
+  .tools-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .categories-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .guides-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .benefit-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  .primary-nav {
+    display: none;
+  }
+
+  .mobile-menu-btn {
+    display: inline-flex;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .hero-visual {
+    max-width: 520px;
+  }
+
+  .content-sections {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding-block: 44px;
+  }
+
+  .hero {
+    padding-block: 40px 36px;
+  }
+
+  .tools-grid,
+  .tools-grid-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .categories-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .steps-grid,
+  .benefit-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .tool-workspace {
+    padding: 20px;
+  }
+
+  .tool-grid-2,
+  .tool-form-grid,
+  .preview-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .kbd-hint {
+    display: none;
+  }
+}
+
+@media (max-width: 520px) {
+  .container {
+    padding-inline: 16px;
+  }
+
+  .site-header {
+    height: 60px;
+  }
+
+  .mobile-drawer {
+    inset: 60px 0 0 0;
+  }
+
+  .hero-search-form {
+    flex-wrap: wrap;
+    padding: 8px;
+  }
+
+  .hero-search-form .btn-primary {
+    width: 100%;
+  }
+
+  .tools-grid,
+  .tools-grid-3,
+  .categories-grid,
+  .guides-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .btn,
+  .filter-tab,
+  .input,
+  .select {
+    min-height: 44px;
+  }
+
+  .toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .toolbar .btn {
+    width: 100%;
+  }
+
+  .file-list-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .file-item-actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+
+  .search-trigger-label {
+    display: none;
+  }
+
+  .icon-btn {
+    padding: 0 10px;
+    min-width: 44px;
+    min-height: 44px;
+  }
+}
+
+@media (max-width: 360px) {
+  .container {
+    padding-inline: 12px;
+  }
+
+  h1 {
+    font-size: 1.75rem;
+  }
+
+  .tool-workspace {
+    padding: 16px;
+  }
+
+  .metrics-row {
+    grid-template-columns: 1fr;
+  }
+}

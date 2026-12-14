@@ -1,0 +1,884 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FreeToolsHub — Free Online Tools for Everyday Tasks</title>
+  <meta name="description" content="Compress images, merge PDFs, count words, format JSON, and calculate percentages, GST, and EMI with 25 free, privacy-friendly browser utilities.">
+  <link rel="canonical" href="./index.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="FreeToolsHub">
+  <meta property="og:title" content="FreeToolsHub — Free Online Tools for Everyday Tasks">
+  <meta property="og:description" content="Compress images, merge PDFs, count words, format JSON, and calculate percentages, GST, and EMI with 25 free, privacy-friendly browser utilities.">
+  <meta property="og:url" content="./index.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="FreeToolsHub — Free Online Tools for Everyday Tasks">
+  <meta name="twitter:description" content="Compress images, merge PDFs, count words, format JSON, and calculate percentages, GST, and EMI with 25 free, privacy-friendly browser utilities.">
+  <meta name="theme-color" content="#6C4CF1">
+  <!-- Optional Google Search Console verification tag (uncomment and paste your verified token): -->
+  <!-- <meta name="google-site-verification" content="YOUR_VERIFICATION_TOKEN"> -->
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <link rel="stylesheet" href="./assets/css/responsive.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "FreeToolsHub",
+  "description": "Free browser-based online utilities platform for images, PDFs, text, developers, and calculators."
+}
+</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "FreeToolsHub",
+  "description": "Everything You Need. All in One Place. 25 free client-side online tools."
+}
+</script>
+</head>
+<body data-root="./">
+  
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="./index.html" aria-label="FreeToolsHub Home">
+        <svg class="brand-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#6C4CF1"/><rect x="14" y="15" width="36" height="9" rx="3" fill="#FFFFFF"/><rect x="14" y="28" width="24" height="9" rx="3" fill="#DDD4FF"/><rect x="14" y="41" width="14" height="9" rx="3" fill="#FFFFFF"/><circle cx="44" cy="45.5" r="5.5" fill="#FFFFFF"/></svg>
+        <span>FreeToolsHub</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="./index.html" aria-current="page">Home</a>
+        <a class="nav-link" href="./tools/index.html">All Tools</a>
+        <div class="nav-dropdown">
+          <button id="categories-dropdown-btn" type="button" class="nav-dropdown-btn" aria-expanded="false" aria-controls="categories-dropdown-menu">
+            <span>Categories</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div id="categories-dropdown-menu" class="nav-dropdown-menu" role="menu">
+            <a class="dropdown-item" href="./tools/image/index.html"><span>Image Tools</span><span class="dropdown-count">5</span></a>
+          <a class="dropdown-item" href="./tools/pdf/index.html"><span>PDF Tools</span><span class="dropdown-count">5</span></a>
+          <a class="dropdown-item" href="./tools/text/index.html"><span>Text Tools</span><span class="dropdown-count">5</span></a>
+          <a class="dropdown-item" href="./tools/developer/index.html"><span>Developer Tools</span><span class="dropdown-count">5</span></a>
+          <a class="dropdown-item" href="./tools/calculators/index.html"><span>Calculators</span><span class="dropdown-count">5</span></a>
+          </div>
+        </div>
+        <a class="nav-link" href="./guides/index.html">Guides</a>
+        <a class="nav-link" href="./pages/about.html">About</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="header-search-btn" type="button" class="icon-btn" aria-label="Search tools">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <span class="search-trigger-label">Search</span>
+          <span class="kbd-hint" aria-hidden="true">Ctrl K</span>
+        </button>
+        <button id="mobile-menu-btn" type="button" class="icon-btn mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+    <nav aria-label="Mobile navigation">
+      <ul class="mobile-nav-list">
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./tools/index.html">All Tools (25)</a></li>
+        <li><a href="./guides/index.html">Guides</a></li>
+        <li><a href="./pages/about.html">About</a></li>
+        <li><a href="./pages/contact.html">Contact</a></li>
+      </ul>
+      <div class="mobile-nav-group-title">Tool Categories</div>
+      <ul class="mobile-nav-list">
+        <li><a href="./tools/image/index.html">Image Tools</a></li>
+        <li><a href="./tools/pdf/index.html">PDF Tools</a></li>
+        <li><a href="./tools/text/index.html">Text Tools</a></li>
+        <li><a href="./tools/developer/index.html">Developer Tools</a></li>
+        <li><a href="./tools/calculators/index.html">Calculators</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <div id="search-modal-backdrop" class="search-modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Search FreeToolsHub tools">
+    <div class="search-modal">
+      <div class="search-modal-head">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <label for="modal-search-input" class="sr-only">Search all tools</label>
+        <input id="modal-search-input" class="search-modal-input" type="search" placeholder="Search 25 free tools (e.g., Compress Image, Merge PDF, GST, JSON)..." autocomplete="off">
+        <button id="modal-search-clear" type="button" class="search-clear-btn" aria-label="Clear search" hidden>&times;</button>
+        <button id="search-modal-close" type="button" class="btn btn-subtle btn-sm">Close</button>
+      </div>
+      <div id="modal-search-results" class="search-modal-body" role="listbox" aria-label="Search results"></div>
+    </div>
+  </div>
+  <main id="main-content">
+    
+    <!-- B. Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h1>Free Online Tools for Everyday Tasks</h1>
+          <p class="hero-lead">Compress images, convert files, calculate percentages, format code and complete everyday tasks with simple, free online utilities.</p>
+
+          <div class="hero-search-wrap">
+            <form id="hero-search-form" class="hero-search-form" role="search" aria-label="Search FreeToolsHub tools">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              <label for="hero-search-input" class="sr-only">Search tools by name, category, or keyword</label>
+              <input id="hero-search-input" class="hero-search-input" type="search" placeholder="Search 25 free tools (Image, PDF, GST, JSON)..." autocomplete="off">
+              <button id="hero-search-clear" type="button" class="search-clear-btn" aria-label="Clear search" hidden>&times;</button>
+              <button type="submit" class="btn btn-primary">Search</button>
+            </form>
+            <div id="hero-search-results" class="search-results-popover" role="listbox" aria-label="Matching tools" hidden></div>
+          </div>
+
+          <div class="hero-meta-links" aria-label="Popular searches">
+            <span>Popular:</span>
+            <a href="./tools/image-compressor.html">Image Compressor</a>
+            <span class="meta-sep" aria-hidden="true">·</span>
+            <a href="./tools/pdf-merger.html">PDF Merger</a>
+            <span class="meta-sep" aria-hidden="true">·</span>
+            <a href="./tools/gst-calculator.html">GST Calculator</a>
+            <span class="meta-sep" aria-hidden="true">·</span>
+            <a href="./tools/json-formatter.html">JSON Formatter</a>
+            <span class="meta-sep" aria-hidden="true">·</span>
+            <a href="./tools/emi-calculator.html">EMI Calculator</a>
+          </div>
+          <div id="recent-tools-bar" class="hero-meta-links" hidden aria-label="Recently used tools"></div>
+        </div>
+
+        
+  <div class="hero-visual" aria-label="Overview of FreeToolsHub browser utilities">
+    <svg viewBox="0 0 460 320" width="460" height="320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Workspace preview showing Image Compressor, PDF Merger, JSON Formatter, and EMI Calculator modules">
+      <rect width="460" height="320" rx="10" fill="#F8F7FC"/>
+      <!-- Top Window Frame -->
+      <rect x="16" y="16" width="428" height="36" rx="8" fill="#FFFFFF" stroke="#EAE7F2"/>
+      <circle cx="34" cy="34" r="4.5" fill="#D4CEE6"/>
+      <circle cx="49" cy="34" r="4.5" fill="#D4CEE6"/>
+      <circle cx="64" cy="34" r="4.5" fill="#D4CEE6"/>
+      <rect x="88" y="27" width="160" height="14" rx="4" fill="#F3F0FF"/>
+      <rect x="372" y="25" width="56" height="18" rx="4" fill="#6C4CF1"/>
+
+      <!-- Module 1: Image Compressor -->
+      <rect x="16" y="66" width="206" height="114" rx="10" fill="#FFFFFF" stroke="#EAE7F2"/>
+      <rect x="32" y="82" width="30" height="30" rx="6" fill="#F3F0FF"/>
+      <rect x="39" y="89" width="16" height="16" rx="3" stroke="#6C4CF1" stroke-width="2"/>
+      <text x="74" y="95" fill="#191827" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700">Image Compressor</text>
+      <text x="74" y="111" fill="#5D5A70" font-family="DM Sans, sans-serif" font-size="11">Local Canvas · WebP / JPG</text>
+      <rect x="32" y="128" width="174" height="8" rx="4" fill="#EAE7F2"/>
+      <rect x="32" y="128" width="128" height="8" rx="4" fill="#6C4CF1"/>
+      <text x="32" y="158" fill="#5D5A70" font-family="JetBrains Mono, monospace" font-size="11">2.4 MB  →  540 KB</text>
+
+      <!-- Module 2: PDF Merger -->
+      <rect x="238" y="66" width="206" height="114" rx="10" fill="#FFFFFF" stroke="#EAE7F2"/>
+      <rect x="254" y="82" width="30" height="30" rx="6" fill="#F3F0FF"/>
+      <path d="M264 89h8l5 5v11h-13V89z" stroke="#6C4CF1" stroke-width="2" fill="none"/>
+      <text x="296" y="95" fill="#191827" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700">PDF Toolkit</text>
+      <text x="296" y="111" fill="#5D5A70" font-family="DM Sans, sans-serif" font-size="11">Merge · Split · Rotate</text>
+      <rect x="254" y="126" width="174" height="16" rx="4" fill="#F8F7FC" stroke="#EAE7F2"/>
+      <rect x="254" y="148" width="174" height="16" rx="4" fill="#F8F7FC" stroke="#EAE7F2"/>
+      <text x="262" y="138" fill="#191827" font-family="JetBrains Mono, monospace" font-size="10">01. cover-letter.pdf</text>
+      <text x="262" y="160" fill="#191827" font-family="JetBrains Mono, monospace" font-size="10">02. resume-2026.pdf</text>
+
+      <!-- Module 3: JSON Formatter -->
+      <rect x="16" y="194" width="206" height="110" rx="10" fill="#FFFFFF" stroke="#EAE7F2"/>
+      <text x="32" y="218" fill="#191827" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700">JSON &amp; Dev Utilities</text>
+      <rect x="32" y="230" width="174" height="58" rx="6" fill="#F8F7FC" stroke="#EAE7F2"/>
+      <text x="42" y="248" fill="#6C4CF1" font-family="JetBrains Mono, monospace" font-size="10">{ "status": "valid",</text>
+      <text x="42" y="264" fill="#191827" font-family="JetBrains Mono, monospace" font-size="10">  "local": true,</text>
+      <text x="42" y="280" fill="#5D5A70" font-family="JetBrains Mono, monospace" font-size="10">  "tools": 25 }</text>
+
+      <!-- Module 4: Financial Calculators -->
+      <rect x="238" y="194" width="206" height="110" rx="10" fill="#FFFFFF" stroke="#EAE7F2"/>
+      <text x="254" y="218" fill="#191827" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700">GST &amp; EMI Calculators</text>
+      <text x="254" y="236" fill="#5D5A70" font-family="DM Sans, sans-serif" font-size="11">Exact formulas · Zero sign-up</text>
+      <rect x="254" y="248" width="82" height="40" rx="6" fill="#F3F0FF"/>
+      <text x="264" y="264" fill="#5D5A70" font-family="DM Sans, sans-serif" font-size="10">CGST + SGST</text>
+      <text x="264" y="280" fill="#6C4CF1" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">9% + 9%</text>
+      <rect x="346" y="248" width="82" height="40" rx="6" fill="#F8F7FC" stroke="#EAE7F2"/>
+      <text x="356" y="264" fill="#5D5A70" font-family="DM Sans, sans-serif" font-size="10">Monthly EMI</text>
+      <text x="356" y="280" fill="#191827" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">8,678.23</text>
+    </svg>
+  </div>
+      </div>
+    </section>
+
+    <!-- AdSense Readiness Slot (hidden until approved publisher ID is configured) -->
+    <div class="container">
+      <div class="ad-slot" data-ad-slot="below-hero" aria-hidden="true" hidden></div>
+    </div>
+
+    <!-- C. Popular Tools -->
+    <section class="section" aria-labelledby="popular-tools-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 id="popular-tools-heading">Popular Tools</h2>
+            <p class="section-subtitle">Eight everyday utilities used most frequently across images, PDFs, writing, code, and finance.</p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="./tools/index.html">Browse All 25 Tools</a>
+        </div>
+        <div class="tools-grid">
+          
+    <article class="tool-card">
+      <div class="tool-card-top">
+        <div class="tool-icon-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg></div>
+        <span class="tool-meta-line">Image Tools</span>
+        <h3 class="tool-card-title">Image Compressor</h3>
+        <p class="tool-card-desc">Reduce JPG, PNG, and WebP file sizes in your browser with side-by-side preview.</p>
+      </div>
+      <a class="tool-card-link" href="./tools/image-compressor.html">Open Tool <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+    </article>
+
+    <article class="tool-card">
+      <div class="tool-card-top">
+        <div class="tool-icon-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg></div>
+        <span class="tool-meta-line">Image Tools</span>
+        <h3 class="tool-card-title">PNG to JPG Converter</h3>
+        <p class="tool-card-desc">Convert transparent PNG graphics to JPG with a customizable background color.</p>
+      </div>
+      <a class="tool-card-link" href="./tools/png-to-jpg.html">Open Tool <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+    </article>
+
+    <article class="tool-card">
+      <div class="tool-card-top">
+        <div class="tool-icon-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg></div>
+        <span class="tool-meta-line">PDF Tools</span>
+        <h3 class="tool-card-title">PDF Merger</h3>
+        <p class="tool-card-desc">Combine multiple PDF documents into a single file with easy reordering.</p>
+      </div>
+      <a class="tool-card-link" href="./tools/pdf-merger.html">Open Tool <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+    </article>
+
+    <article class="tool-card">
+      <div class="tool-card-top">
+        <div class="tool-icon-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 7 4 4 20 4 20 7"/><line x1="9" y1="20" x2="15" y2="20"/><line x1="12" y1="4" x2="12" y2="20"/></svg></div>
+        <span class="tool-meta-line">Text Tools</span>
+        <h3 class="tool-card-title">Word Counter</h3>
+        <p class="tool-card-desc">Count words, characters, sentences, paragraphs, and estimated reading time.</p>
+      </div>
+      <a class="tool-card-link" href="./tools/word-counter.html">Open Tool <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+    </article>
+
+    <article class="tool-card">
+      <div class="tool-card-top">
+        <div class="tool-icon-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
+        <span class="tool-meta-line">Developer Tools</span>
+        <h3 class="tool-card-title">JSON Formatter</h3>
+        <p class="tool-card-desc">Validate, pretty-print, and minify JSON safely with clear syntax error messages.</p>
+      </div>
+      <a class="tool-card-link" href="./tools/json-formatter.html">Open Tool <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+    </article>
+
+    <article class="tool-card">
+      <div class="tool-card-top">
+        <div class="tool-icon-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="10" y2="11"/><line x1="14" y1="11" x2="16" y2="11"/><line x1="8" y1="15" x2="10" y2="15"/><line x1="14" y1="15" x2="16" y2="15"/><line x1="8" y1="19" x2="16" y2="19"/></svg></div>
+        <span class="tool-meta-line">Calculators</span>
+        <h3 class="tool-card-title">Percentage Calculator</h3>
+        <p class="tool-card-desc">Compute X% of a number, percentage increase, decrease, and percentage difference.</p>
+      </div>
+      <a class="tool-card-link" href="./tools/percentage-calculator.html">Open Tool <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+    </article>
+
+    <article class="tool-card">
+      <div class="tool-card-top">
+        <div class="tool-icon-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="10" y2="11"/><line x1="14" y1="11" x2="16" y2="11"/><line x1="8" y1="15" x2="10" y2="15"/><line x1="14" y1="15" x2="16" y2="15"/><line x1="8" y1="19" x2="16" y2="19"/></svg></div>
+        <span class="tool-meta-line">Calculators</span>
+        <h3 class="tool-card-title">GST Calculator</h3>
+        <p class="tool-card-desc">Calculate inclusive and exclusive GST with CGST and SGST breakdown for India.</p>
+      </div>
+      <a class="tool-card-link" href="./tools/gst-calculator.html">Open Tool <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+    </article>
+
+    <article class="tool-card">
+      <div class="tool-card-top">
+        <div class="tool-icon-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="10" y2="11"/><line x1="14" y1="11" x2="16" y2="11"/><line x1="8" y1="15" x2="10" y2="15"/><line x1="14" y1="15" x2="16" y2="15"/><line x1="8" y1="19" x2="16" y2="19"/></svg></div>
+        <span class="tool-meta-line">Calculators</span>
+        <h3 class="tool-card-title">EMI Calculator</h3>
+        <p class="tool-card-desc">Calculate monthly loan EMI, total interest, total repayment, and yearly amortization.</p>
+      </div>
+      <a class="tool-card-link" href="./tools/emi-calculator.html">Open Tool <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+    </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- D. Tool Categories -->
+    <section class="section section-surface" aria-labelledby="categories-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 id="categories-heading">Tool Categories</h2>
+            <p class="section-subtitle">Explore focused collections organized by task—five dedicated utilities in each category.</p>
+          </div>
+        </div>
+        <div class="categories-grid">
+          
+            <a class="category-card" href="./tools/image/index.html">
+              <div class="tool-icon-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg></div>
+              <h3 style="margin-bottom:4px;">Image Tools</h3>
+              <p class="tool-card-desc">Compress, resize, crop, and convert JPG, PNG, and WebP images right in your browser.</p>
+              <span class="category-card-count">5 free tools</span>
+            </a>
+
+            <a class="category-card" href="./tools/pdf/index.html">
+              <div class="tool-icon-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg></div>
+              <h3 style="margin-bottom:4px;">PDF Tools</h3>
+              <p class="tool-card-desc">Merge, split, rotate, extract pages, and optimize PDF documents with local processing.</p>
+              <span class="category-card-count">5 free tools</span>
+            </a>
+
+            <a class="category-card" href="./tools/text/index.html">
+              <div class="tool-icon-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 7 4 4 20 4 20 7"/><line x1="9" y1="20" x2="15" y2="20"/><line x1="12" y1="4" x2="12" y2="20"/></svg></div>
+              <h3 style="margin-bottom:4px;">Text Tools</h3>
+              <p class="tool-card-desc">Count words, convert letter case, compare text differences, generate placeholder copy, and reverse text.</p>
+              <span class="category-card-count">5 free tools</span>
+            </a>
+
+            <a class="category-card" href="./tools/developer/index.html">
+              <div class="tool-icon-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
+              <h3 style="margin-bottom:4px;">Developer Tools</h3>
+              <p class="tool-card-desc">Format JSON, encode Base64 or URLs, minify HTML markup, and inspect accessible colors.</p>
+              <span class="category-card-count">5 free tools</span>
+            </a>
+
+            <a class="category-card" href="./tools/calculators/index.html">
+              <div class="tool-icon-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="10" y2="11"/><line x1="14" y1="11" x2="16" y2="11"/><line x1="8" y1="15" x2="10" y2="15"/><line x1="14" y1="15" x2="16" y2="15"/><line x1="8" y1="19" x2="16" y2="19"/></svg></div>
+              <h3 style="margin-bottom:4px;">Calculators</h3>
+              <p class="tool-card-desc">Calculate percentages, exact age, Indian GST with CGST/SGST split, discounts, and loan EMI.</p>
+              <span class="category-card-count">5 free tools</span>
+            </a>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="ad-slot" data-ad-slot="mid-homepage" aria-hidden="true" hidden></div>
+    </div>
+
+    <!-- E. All Tools -->
+    <section id="all-tools" class="section" aria-labelledby="all-tools-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 id="all-tools-heading">All 25 Online Tools</h2>
+            <p id="visible-tools-count" class="section-subtitle">Showing 25 tools across 5 categories.</p>
+          </div>
+          <div class="filter-tabs" role="group" aria-label="Filter tools by category">
+            <button type="button" class="filter-tab active" data-filter-category="all" aria-pressed="true">All (25)</button>
+            <button type="button" class="filter-tab" data-filter-category="image" aria-pressed="false">Image</button>
+            <button type="button" class="filter-tab" data-filter-category="pdf" aria-pressed="false">PDF</button>
+            <button type="button" class="filter-tab" data-filter-category="text" aria-pressed="false">Text</button>
+            <button type="button" class="filter-tab" data-filter-category="developer" aria-pressed="false">Developer</button>
+            <button type="button" class="filter-tab" data-filter-category="calculators" aria-pressed="false">Calculators</button>
+          </div>
+        </div>
+        <div class="tools-grid">
+          
+    <article class="tool-card" data-tool-category="image">
+      <div class="tool-card-top">
+        <div class="tool-icon-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg></div>
+        <span class="tool-meta-line">Image Tools</span>
+        <h3 class="tool-card-title">Image Compressor</h3>
+        <p class="tool-card-desc">Reduce JPG, PNG, and WebP file sizes in your browser with side-by-side preview.</p>
+      </div>
+      <a class="tool-card-link" href="./tools/image-compressor.html">Open Tool <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+    </article>
+
+    <article class="tool-card" data-tool-category="image">
+      <div class="tool-card-top">
+        <div class="tool-icon-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg></div>
+        <span class="tool-meta-line">Image Tools</span>
+        <h3 class="tool-card-title">Image Resizer</h3>
+        <p class="tool-card-desc">Resize images to exact pixel dimensions with optional aspect ratio lock.</p>
+      </div>
+      <a class="tool-card-link" href="./tools/image-resizer.html">Open Tool <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+    </article>
+
+    <article class="tool-card" data-tool-category="image">
+      <div class="tool-card-top">
+        <div class="tool-icon-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg></div>
+        <span class="tool-meta-line">Image Tools</span>
+        <h3 class="tool-card-title">JPG to PNG Converter</h3>
+        <p class="tool-card-desc">Convert JPG and JPEG photos into lossless PNG files locally using Canvas.</p>
+      </div>
+      <a class="tool-card-link" href="./tools/jpg-to-png.html">Open Tool <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+    </article>
+
+    <article class="tool-card" data-tool-category="image">
+      <div class="tool-card-top">
+        <div class="tool-icon-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg></div>
+        <span class="tool-meta-line">Image Tools</span>
+        <h3 class="tool-card-title">PNG to JPG Converter</h3>
+        <p class="tool-card-desc">Convert transparent PNG graphics to JPG with a customizable background color.</p>
+      </div>
+      <a class="tool-card-link" href="./tools/png-to-jpg.html">Open Tool <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+    </article>
+
+    <article class="tool-card" data-tool-category="image">
+      <div class="tool-card-top">
+        <div class="tool-icon-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg></div>
+        <span class="tool-meta-line">Image Tools</span>
+        <h3 class="tool-card-title">Image Cropper</h3>
+        <p class="tool-card-desc">Select exact crop coordinates or aspect presets and download cropped images.</p>
+      </div>
+      <a class="tool-card-link" href="./tools/image-cropper.html">Open Tool <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+    </article>
+
+    <article class="tool-card" data-tool-category="pdf">
+      <div class="tool-card-top">
+        <div class="tool-icon-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg></div>
+        <span class="tool-meta-line">PDF Tools</span>
+        <h3 class="tool-card-title">PDF Merger</h3>
+        <p class="tool-card-desc">Combine multiple PDF documents into a single file with easy reordering.</p>
+      </div>
+      <a class="tool-card-link" href="./tools/pdf-merger.html">Open Tool <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+    </article>
+
+    <article class="tool-card" data-tool-category="pdf">
+      <div class="tool-card-top">
+        <div class="tool-icon-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg></div>
+        <span class="tool-meta-line">PDF Tools</span>
+        <h3 class="tool-card-title">PDF Splitter</h3>
+        <p class="tool-card-desc">Split a PDF by custom page ranges and download each exported document.</p>
+      </div>
+      <a class="tool-card-link" href="./tools/pdf-splitter.html">Open Tool <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+    </article>
+
+    <article class="tool-card" data-tool-category="pdf">
+      <div class="tool-card-top">
+        <div class="tool-icon-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg></div>
+        <span class="tool-meta-line">PDF Tools</span>
+        <h3 class="tool-card-title">PDF Compressor</h3>
+        <p class="tool-card-desc">Safely rewrite and strip unused PDF object overhead locally with honest reporting.</p>
+      </div>
+      <a class="tool-card-link" href="./tools/pdf-compressor.html">Open Tool <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+    </article>
+
+    <article class="tool-card" data-tool-category="pdf">
+      <div class="tool-card-top">
+        <div class="tool-icon-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg></div>
+        <span class="tool-meta-line">PDF Tools</span>
+        <h3 class="tool-card-title">PDF Rotator</h3>
+        <p class="tool-card-desc">Rotate all or selected PDF pages by 90, 180, or 270 degrees locally.</p>
+      </div>
+      <a class="tool-card-link" href="./tools/pdf-rotator.html">Open Tool <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+    </article>
+
+    <article class="tool-card" data-tool-category="pdf">
+      <div class="tool-card-top">
+        <div class="tool-icon-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg></div>
+        <span class="tool-meta-line">PDF Tools</span>
+        <h3 class="tool-card-title">PDF Page Extractor</h3>
+        <p class="tool-card-desc">Pick specific page numbers from a PDF and save them as a brand-new file.</p>
+      </div>
+      <a class="tool-card-link" href="./tools/pdf-page-extractor.html">Open Tool <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+    </article>
+
+    <article class="tool-card" data-tool-category="text">
+      <div class="tool-card-top">
+        <div class="tool-icon-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 7 4 4 20 4 20 7"/><line x1="9" y1="20" x2="15" y2="20"/><line x1="12" y1="4" x2="12" y2="20"/></svg></div>
+        <span class="tool-meta-line">Text Tools</span>
+        <h3 class="tool-card-title">Word Counter</h3>
+        <p class="tool-card-desc">Count words, characters, sentences, paragraphs, and estimated reading time.</p>
+      </div>
+      <a class="tool-card-link" href="./tools/word-counter.html">Open Tool <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+    </article>
+
+    <article class="tool-card" data-tool-category="text">
+      <div class="tool-card-top">
+        <div class="tool-icon-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 7 4 4 20 4 20 7"/><line x1="9" y1="20" x2="15" y2="20"/><line x1="12" y1="4" x2="12" y2="20"/></svg></div>
+        <span class="tool-meta-line">Text Tools</span>
+        <h3 class="tool-card-title">Case Converter</h3>
+        <p class="tool-card-desc">Switch text between UPPERCASE, lowercase, Title Case, Sentence case, and Toggle Case.</p>
+      </div>
+      <a class="tool-card-link" href="./tools/case-converter.html">Open Tool <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+    </article>
+
+    <article class="tool-card" data-tool-category="text">
+      <div class="tool-card-top">
+        <div class="tool-icon-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 7 4 4 20 4 20 7"/><line x1="9" y1="20" x2="15" y2="20"/><line x1="12" y1="4" x2="12" y2="20"/></svg></div>
+        <span class="tool-meta-line">Text Tools</span>
+        <h3 class="tool-card-title">Text Diff Checker</h3>
+        <p class="tool-card-desc">Compare two text inputs line by line and inspect additions and removals.</p>
+      </div>
+      <a class="tool-card-link" href="./tools/text-diff-checker.html">Open Tool <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+    </article>
+
+    <article class="tool-card" data-tool-category="text">
+      <div class="tool-card-top">
+        <div class="tool-icon-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 7 4 4 20 4 20 7"/><line x1="9" y1="20" x2="15" y2="20"/><line x1="12" y1="4" x2="12" y2="20"/></svg></div>
+        <span class="tool-meta-line">Text Tools</span>
+        <h3 class="tool-card-title">Lorem Ipsum Generator</h3>
+        <p class="tool-card-desc">Generate placeholder paragraphs, sentences, or exact word counts for layouts.</p>
+      </div>
+      <a class="tool-card-link" href="./tools/lorem-ipsum-generator.html">Open Tool <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+    </article>
+
+    <article class="tool-card" data-tool-category="text">
+      <div class="tool-card-top">
+        <div class="tool-icon-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 7 4 4 20 4 20 7"/><line x1="9" y1="20" x2="15" y2="20"/><line x1="12" y1="4" x2="12" y2="20"/></svg></div>
+        <span class="tool-meta-line">Text Tools</span>
+        <h3 class="tool-card-title">Text Reverser</h3>
+        <p class="tool-card-desc">Reverse text by characters, word order, or line order in one click.</p>
+      </div>
+      <a class="tool-card-link" href="./tools/text-reverser.html">Open Tool <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+    </article>
+
+    <article class="tool-card" data-tool-category="developer">
+      <div class="tool-card-top">
+        <div class="tool-icon-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
+        <span class="tool-meta-line">Developer Tools</span>
+        <h3 class="tool-card-title">JSON Formatter</h3>
+        <p class="tool-card-desc">Validate, pretty-print, and minify JSON safely with clear syntax error messages.</p>
+      </div>
+      <a class="tool-card-link" href="./tools/json-formatter.html">Open Tool <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+    </article>
+
+    <article class="tool-card" data-tool-category="developer">
+      <div class="tool-card-top">
+        <div class="tool-icon-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
+        <span class="tool-meta-line">Developer Tools</span>
+        <h3 class="tool-card-title">Base64 Encoder / Decoder</h3>
+        <p class="tool-card-desc">Encode UTF-8 text into Base64 or decode and validate Base64 strings.</p>
+      </div>
+      <a class="tool-card-link" href="./tools/base64-encoder-decoder.html">Open Tool <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+    </article>
+
+    <article class="tool-card" data-tool-category="developer">
+      <div class="tool-card-top">
+        <div class="tool-icon-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
+        <span class="tool-meta-line">Developer Tools</span>
+        <h3 class="tool-card-title">HTML Minifier</h3>
+        <p class="tool-card-desc">Compress HTML markup safely while preserving scripts, styles, and preformatted blocks.</p>
+      </div>
+      <a class="tool-card-link" href="./tools/html-minifier.html">Open Tool <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+    </article>
+
+    <article class="tool-card" data-tool-category="developer">
+      <div class="tool-card-top">
+        <div class="tool-icon-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
+        <span class="tool-meta-line">Developer Tools</span>
+        <h3 class="tool-card-title">URL Encoder / Decoder</h3>
+        <p class="tool-card-desc">Percent-encode query parameters and decode URLs with malformed input checks.</p>
+      </div>
+      <a class="tool-card-link" href="./tools/url-encoder-decoder.html">Open Tool <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+    </article>
+
+    <article class="tool-card" data-tool-category="developer">
+      <div class="tool-card-top">
+        <div class="tool-icon-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
+        <span class="tool-meta-line">Developer Tools</span>
+        <h3 class="tool-card-title">Color Picker</h3>
+        <p class="tool-card-desc">Inspect colors and copy HEX, RGB, HSL codes along with WCAG contrast ratios.</p>
+      </div>
+      <a class="tool-card-link" href="./tools/color-picker.html">Open Tool <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+    </article>
+
+    <article class="tool-card" data-tool-category="calculators">
+      <div class="tool-card-top">
+        <div class="tool-icon-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="10" y2="11"/><line x1="14" y1="11" x2="16" y2="11"/><line x1="8" y1="15" x2="10" y2="15"/><line x1="14" y1="15" x2="16" y2="15"/><line x1="8" y1="19" x2="16" y2="19"/></svg></div>
+        <span class="tool-meta-line">Calculators</span>
+        <h3 class="tool-card-title">Percentage Calculator</h3>
+        <p class="tool-card-desc">Compute X% of a number, percentage increase, decrease, and percentage difference.</p>
+      </div>
+      <a class="tool-card-link" href="./tools/percentage-calculator.html">Open Tool <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+    </article>
+
+    <article class="tool-card" data-tool-category="calculators">
+      <div class="tool-card-top">
+        <div class="tool-icon-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="10" y2="11"/><line x1="14" y1="11" x2="16" y2="11"/><line x1="8" y1="15" x2="10" y2="15"/><line x1="14" y1="15" x2="16" y2="15"/><line x1="8" y1="19" x2="16" y2="19"/></svg></div>
+        <span class="tool-meta-line">Calculators</span>
+        <h3 class="tool-card-title">Age Calculator</h3>
+        <p class="tool-card-desc">Calculate exact age in years, months, and days with next-birthday countdown.</p>
+      </div>
+      <a class="tool-card-link" href="./tools/age-calculator.html">Open Tool <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+    </article>
+
+    <article class="tool-card" data-tool-category="calculators">
+      <div class="tool-card-top">
+        <div class="tool-icon-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="10" y2="11"/><line x1="14" y1="11" x2="16" y2="11"/><line x1="8" y1="15" x2="10" y2="15"/><line x1="14" y1="15" x2="16" y2="15"/><line x1="8" y1="19" x2="16" y2="19"/></svg></div>
+        <span class="tool-meta-line">Calculators</span>
+        <h3 class="tool-card-title">GST Calculator</h3>
+        <p class="tool-card-desc">Calculate inclusive and exclusive GST with CGST and SGST breakdown for India.</p>
+      </div>
+      <a class="tool-card-link" href="./tools/gst-calculator.html">Open Tool <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+    </article>
+
+    <article class="tool-card" data-tool-category="calculators">
+      <div class="tool-card-top">
+        <div class="tool-icon-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="10" y2="11"/><line x1="14" y1="11" x2="16" y2="11"/><line x1="8" y1="15" x2="10" y2="15"/><line x1="14" y1="15" x2="16" y2="15"/><line x1="8" y1="19" x2="16" y2="19"/></svg></div>
+        <span class="tool-meta-line">Calculators</span>
+        <h3 class="tool-card-title">Discount Calculator</h3>
+        <p class="tool-card-desc">Find final sale price and total savings from original price and discount rate.</p>
+      </div>
+      <a class="tool-card-link" href="./tools/discount-calculator.html">Open Tool <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+    </article>
+
+    <article class="tool-card" data-tool-category="calculators">
+      <div class="tool-card-top">
+        <div class="tool-icon-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="10" y2="11"/><line x1="14" y1="11" x2="16" y2="11"/><line x1="8" y1="15" x2="10" y2="15"/><line x1="14" y1="15" x2="16" y2="15"/><line x1="8" y1="19" x2="16" y2="19"/></svg></div>
+        <span class="tool-meta-line">Calculators</span>
+        <h3 class="tool-card-title">EMI Calculator</h3>
+        <p class="tool-card-desc">Calculate monthly loan EMI, total interest, total repayment, and yearly amortization.</p>
+      </div>
+      <a class="tool-card-link" href="./tools/emi-calculator.html">Open Tool <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+    </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- F. Why FreeToolsHub -->
+    <section class="section section-surface" aria-labelledby="why-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 id="why-heading">Why FreeToolsHub</h2>
+            <p class="section-subtitle">Everything You Need. All in One Place—engineered for clarity, privacy, and everyday reliability.</p>
+          </div>
+        </div>
+        <div class="benefit-grid">
+          <div class="benefit-item">
+            <span class="benefit-index">01</span>
+            <h3>Free to Use</h3>
+            <p class="tool-card-desc">Every tool works out of the box without subscriptions, watermarks, or daily file quotas.</p>
+          </div>
+          <div class="benefit-item">
+            <span class="benefit-index">02</span>
+            <h3>No Registration</h3>
+            <p class="tool-card-desc">Open a tool, complete your task, and close the tab—no email sign-ups or account walls.</p>
+          </div>
+          <div class="benefit-item">
+            <span class="benefit-index">03</span>
+            <h3>Privacy-Friendly</h3>
+            <p class="tool-card-desc">Images, PDFs, text, and JSON are processed locally inside your browser rather than uploaded to remote servers.</p>
+          </div>
+          <div class="benefit-item">
+            <span class="benefit-index">04</span>
+            <h3>Mobile-Friendly</h3>
+            <p class="tool-card-desc">Responsive layouts and comfortable touch targets work smoothly from 320px smartphones to wide desktops.</p>
+          </div>
+          <div class="benefit-item">
+            <span class="benefit-index">05</span>
+            <h3>Fast Performance</h3>
+            <p class="tool-card-desc">Built with clean HTML5, CSS3, and lightweight vanilla JavaScript without heavy framework bundles.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- G. How It Works -->
+    <section class="section" aria-labelledby="how-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 id="how-heading">How It Works</h2>
+            <p class="section-subtitle">Three straightforward steps from input to result—without waiting on server upload queues.</p>
+          </div>
+        </div>
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-num">01.</span>
+            <h3>Select a Tool</h3>
+            <p class="tool-card-desc">Search by keyword or pick from Image, PDF, Text, Developer, and Calculator categories.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">02.</span>
+            <h3>Enter or Upload Data</h3>
+            <p class="tool-card-desc">Drop a file from your device or enter numbers and text. Inputs are validated immediately in your browser.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">03.</span>
+            <h3>Copy or Download</h3>
+            <p class="tool-card-desc">Inspect previews, statistics, or breakdowns and download your output file or copy results in one click.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- H. Useful Guides -->
+    <section class="section section-surface" aria-labelledby="guides-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 id="guides-heading">Useful Guides &amp; Tutorials</h2>
+            <p class="section-subtitle">Practical step-by-step explanations and worked examples to get accurate results faster.</p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="./guides/index.html">View All Guides</a>
+        </div>
+        <div class="guides-grid">
+          
+            <a class="guide-card" href="./guides/how-to-compress-images-online.html">
+              <div>
+                <div class="tool-meta-line">Image Guides · 4 min read</div>
+                <h3 style="margin-top:8px;">How to Compress Images Online Without Losing Visible Quality</h3>
+                <p class="tool-card-desc">Understand JPEG, PNG, and WebP tradeoffs and shrink large photos for faster websites and cleaner email attachments.</p>
+              </div>
+              <span class="tool-card-link">Read Guide <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+            </a>
+
+            <a class="guide-card" href="./guides/how-to-convert-png-to-jpg.html">
+              <div>
+                <div class="tool-meta-line">Image Guides · 3 min read</div>
+                <h3 style="margin-top:8px;">How to Convert PNG to JPG Cleanly (Including Transparent Backgrounds)</h3>
+                <p class="tool-card-desc">Learn when converting PNG to JPG saves megabytes and how to prevent transparent logos from turning black.</p>
+              </div>
+              <span class="tool-card-link">Read Guide <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+            </a>
+
+            <a class="guide-card" href="./guides/how-to-calculate-percentage.html">
+              <div>
+                <div class="tool-meta-line">Calculator Guides · 4 min read</div>
+                <h3 style="margin-top:8px;">How to Calculate Percentage: Everyday Formulas and Worked Examples</h3>
+                <p class="tool-card-desc">Clear formulas and step-by-step examples for discounts, salary raises, exam scores, and comparing two figures.</p>
+              </div>
+              <span class="tool-card-link">Read Guide <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+            </a>
+
+            <a class="guide-card" href="./guides/how-to-calculate-gst-in-india.html">
+              <div>
+                <div class="tool-meta-line">Calculator Guides · 5 min read</div>
+                <h3 style="margin-top:8px;">How to Calculate GST in India: Exclusive, Inclusive, CGST &amp; SGST Explained</h3>
+                <p class="tool-card-desc">Practical invoicing guide covering GST exclusive and inclusive formulas with CGST/SGST splits for Indian businesses.</p>
+              </div>
+              <span class="tool-card-link">Read Guide <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+            </a>
+
+            <a class="guide-card" href="./guides/how-to-format-json-online.html">
+              <div>
+                <div class="tool-meta-line">Developer Guides · 4 min read</div>
+                <h3 style="margin-top:8px;">How to Format and Validate JSON Online Safely</h3>
+                <p class="tool-card-desc">Spot missing quotes, trailing commas, and nested payload errors quickly using browser-local JSON validation.</p>
+              </div>
+              <span class="tool-card-link">Read Guide <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+            </a>
+
+            <a class="guide-card" href="./guides/how-to-merge-pdf-files.html">
+              <div>
+                <div class="tool-meta-line">PDF Guides · 4 min read</div>
+                <h3 style="margin-top:8px;">How to Merge PDF Files Safely Without Uploading Private Documents</h3>
+                <p class="tool-card-desc">Combine multi-file PDF packets privately on your own computer or phone and fix page ordering before sharing.</p>
+              </div>
+              <span class="tool-card-link">Read Guide <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+            </a>
+
+            <a class="guide-card" href="./guides/how-to-count-words-online.html">
+              <div>
+                <div class="tool-meta-line">Writing Guides · 3 min read</div>
+                <h3 style="margin-top:8px;">How to Count Words Online and Optimize Content Length</h3>
+                <p class="tool-card-desc">Practical length targets for SEO titles, meta descriptions, resumes, and blog articles.</p>
+              </div>
+              <span class="tool-card-link">Read Guide <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+            </a>
+
+            <a class="guide-card" href="./guides/how-to-calculate-loan-emi.html">
+              <div>
+                <div class="tool-meta-line">Calculator Guides · 5 min read</div>
+                <h3 style="margin-top:8px;">How to Calculate Loan EMI and Read an Amortization Schedule</h3>
+                <p class="tool-card-desc">Break down the reducing-balance EMI formula and see how small tenure changes save lakhs in interest.</p>
+              </div>
+              <span class="tool-card-link">Read Guide <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+            </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- I. FAQ Section -->
+    <section class="section" aria-labelledby="faq-heading">
+      <div class="container container-narrow">
+        <h2 id="faq-heading">Frequently Asked Questions</h2>
+        <p class="section-subtitle" style="margin-bottom:24px;">Clear answers about privacy, local browser processing, and supported tools.</p>
+        <div class="faq-list">
+          
+            <details class="faq-item">
+              <summary>Are all tools on FreeToolsHub completely free to use?</summary>
+              <div class="faq-answer">Yes. Every one of our 25 image, PDF, text, developer, and calculator utilities is free to use directly in your browser with no account registration or usage paywalls.</div>
+            </details>
+
+            <details class="faq-item">
+              <summary>What happens to images and PDFs I upload to FreeToolsHub?</summary>
+              <div class="faq-answer">Your files stay on your device. Image tools use the browser’s native HTML5 Canvas API and PDF tools use the bundled open-source pdf-lib library running locally inside your browser tab.</div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Do the calculators work offline or on mobile phones?</summary>
+              <div class="faq-answer">Every calculator and text utility runs purely in client-side vanilla JavaScript with a mobile-first responsive layout tested down to 320px screens.</div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Which third-party libraries does FreeToolsHub use?</summary>
+              <div class="faq-answer">Only pdf-lib (MIT License) is loaded on the five PDF tool pages to read, combine, split, rotate, and export PDF documents locally. All other 20 tools use zero external JavaScript libraries.</div>
+            </details>
+        </div>
+      </div>
+    </section>
+  
+  </main>
+  
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand-link" href="./index.html" style="margin-bottom:12px;">
+            <svg class="brand-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#6C4CF1"/><rect x="14" y="15" width="36" height="9" rx="3" fill="#FFFFFF"/><rect x="14" y="28" width="24" height="9" rx="3" fill="#DDD4FF"/><rect x="14" y="41" width="14" height="9" rx="3" fill="#FFFFFF"/><circle cx="44" cy="45.5" r="5.5" fill="#FFFFFF"/></svg>
+            <span>FreeToolsHub</span>
+          </a>
+          <p style="font-size:0.9rem;max-width:34ch;margin-bottom:0;">
+            Everything You Need. All in One Place. Free browser-based utilities built for speed, accuracy, and privacy.
+          </p>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Categories</div>
+          <ul class="footer-links">
+            <li><a href="./tools/image/index.html">Image Tools</a></li>
+            <li><a href="./tools/pdf/index.html">PDF Tools</a></li>
+            <li><a href="./tools/text/index.html">Text Tools</a></li>
+            <li><a href="./tools/developer/index.html">Developer Tools</a></li>
+            <li><a href="./tools/calculators/index.html">Calculators</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Popular Tools</div>
+          <ul class="footer-links">
+            <li><a href="./tools/image-compressor.html">Image Compressor</a></li>
+            <li><a href="./tools/pdf-merger.html">PDF Merger</a></li>
+            <li><a href="./tools/word-counter.html">Word Counter</a></li>
+            <li><a href="./tools/json-formatter.html">JSON Formatter</a></li>
+            <li><a href="./tools/gst-calculator.html">GST Calculator</a></li>
+            <li><a href="./tools/emi-calculator.html">EMI Calculator</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Platform</div>
+          <ul class="footer-links">
+            <li><a href="./pages/about.html">About</a></li>
+            <li><a href="./pages/contact.html">Contact</a></li>
+            <li><a href="./pages/privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="./pages/terms.html">Terms</a></li>
+            <li><a href="./pages/disclaimer.html">Disclaimer</a></li>
+            <li><a href="./pages/sitemap.html">Sitemap</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 FreeToolsHub. All rights reserved.</span>
+        <span>All file tools process directly in your browser.</span>
+      </div>
+    </div>
+  </footer>
+  <script defer src="./assets/js/utilities.js"></script>
+  <script defer src="./assets/js/seo.js"></script>
+  <script defer src="./assets/js/search.js"></script>
+  <script defer src="./assets/js/app.js"></script>
+  
+  
+</body>
+</html>
